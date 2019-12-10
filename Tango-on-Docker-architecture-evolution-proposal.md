@@ -1,4 +1,4 @@
-Below is a list of points (from user/ developer perspective) that we should consider when defining the shaope of the "official" Tango Docker images.
+Below is a list of points (from user/ developer perspective) that we should consider when defining the shape of the "official" Tango Docker images.
 
 # Images
 
